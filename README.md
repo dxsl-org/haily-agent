@@ -77,6 +77,8 @@ Không được bán, cho thuê, phân phối lại, cung cấp như dịch vụ
 Dùng cho nhóm, công ty hay tổ chức: liên hệ trước qua haily@dxsl.org.
 Phần mềm được cung cấp "nguyên trạng", không bảo hành.
 
+Haily dùng nhiều thành phần mã nguồn mở, mỗi thành phần theo giấy phép riêng: danh sách và toàn văn giấy phép ở [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), cũng được cài kèm Haily.
+
 Toàn văn: [LICENSE](LICENSE). Điều khoản sử dụng: [haily.dxsl.org/vi/terms](https://haily.dxsl.org/vi/terms/) · Quyền riêng tư: [haily.dxsl.org/vi/privacy](https://haily.dxsl.org/vi/privacy/).
 
 ## Liên hệ
@@ -116,6 +118,8 @@ Haily is **closed-source** software, © DXSL. You may use it **free of charge fo
 (including your own day-to-day work) on computers you own or control. You may not sell, rent,
 redistribute, offer as a service, reverse-engineer or modify it. For use across a team, company
 or organisation, contact haily@dxsl.org first. Provided "as is", without warranty.
+
+Haily includes open-source components, each under its own license: see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), also installed with Haily.
 
 Full text: [LICENSE](LICENSE). Terms of use: [haily.dxsl.org/en/terms](https://haily.dxsl.org/en/terms/) · Privacy: [haily.dxsl.org/en/privacy](https://haily.dxsl.org/en/privacy/).
 

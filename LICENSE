@@ -38,7 +38,9 @@ haily-cli and the background service), their updates, and any accompanying files
 4. Third-party components
 
    Haily includes open-source components. Each is licensed to you under its own license,
-   and nothing in this license limits the rights those licenses grant you.
+   and nothing in this license limits the rights those licenses grant you. They are listed
+   with their license texts in THIRD_PARTY_LICENSES.md, installed with Haily and published
+   in this repository.
 
 5. Your responsibility
 
@@ -88,6 +90,6 @@ cho thuê, phân phối lại, cung cấp như dịch vụ, sao chép ngoài m�
 ngược hay sửa đổi Haily, hoặc gỡ bỏ thông báo bản quyền. Dùng cho nhóm, công ty, tổ chức cần
 DXSL đồng ý trước bằng văn bản (haily@dxsl.org). Dịch vụ bên thứ ba (nhà cung cấp mô hình AI,
 Telegram, GitHub…) theo điều khoản riêng của họ. Các thành phần mã nguồn mở đi kèm giữ nguyên
-giấy phép của chúng. Phần mềm được cung cấp nguyên trạng, không bảo hành; DXSL không chịu trách
+giấy phép của chúng (danh sách và toàn văn giấy phép: THIRD_PARTY_LICENSES.md). Phần mềm được cung cấp nguyên trạng, không bảo hành; DXSL không chịu trách
 nhiệm về thiệt hại gián tiếp hay mất dữ liệu trong phạm vi pháp luật cho phép. Giấy phép tự chấm
 dứt khi bạn vi phạm.
