@@ -1,0 +1,93 @@
+Haily Free Personal Use License
+
+Copyright (c) 2026 DXSL (https://dxsl.org). All rights reserved.
+
+"Haily" means the Haily software distributed by DXSL in binary form, including the
+installers published in this repository, the applications they install (Haily, Haily Robot,
+haily-cli and the background service), their updates, and any accompanying files.
+
+1. Grant of license
+
+   DXSL grants you a free, personal, non-exclusive, non-transferable, revocable license to
+   install and use Haily on computers you own or control, for your personal use, including
+   your own day-to-day work.
+
+2. Restrictions
+
+   Haily is closed-source software. DXSL keeps all rights not expressly granted here. You
+   may not:
+
+   a. sell, rent, lease, lend, sublicense or redistribute Haily, or offer it to others as a
+      hosted or managed service;
+   b. copy Haily, except to install and use it as permitted above and to keep backups;
+   c. decompile, disassemble, reverse-engineer or modify Haily, except to the extent the
+      applicable law expressly permits this despite this restriction;
+   d. remove or alter any copyright, trademark or other proprietary notices.
+
+   Use of Haily across a team, company or organisation needs DXSL's prior written
+   permission; contact haily@dxsl.org. Paid services offered as "Haily Pro" are governed by
+   their own terms.
+
+3. Third-party services
+
+   Haily can connect to services operated by others (for example AI model providers,
+   Telegram, GitHub and websites it visits on your behalf). Your use of those services is
+   governed by their own terms, any fees they charge are between you and them, and you are
+   responsible for complying with them.
+
+4. Third-party components
+
+   Haily includes open-source components. Each is licensed to you under its own license,
+   and nothing in this license limits the rights those licenses grant you.
+
+5. Your responsibility
+
+   You choose what Haily may do without asking. You are responsible for the actions you
+   approve or allow, for using Haily lawfully, and for checking its output before relying on
+   it. AI output can be wrong.
+
+6. No warranty
+
+   HAILY IS PROVIDED FREE OF CHARGE AND "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, OR UNINTERRUPTED OR ERROR-FREE OPERATION.
+
+7. Limitation of liability
+
+   TO THE FULLEST EXTENT PERMITTED BY LAW, DXSL SHALL NOT BE LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS OR
+   BUSINESS, ARISING OUT OF OR IN CONNECTION WITH THE USE OF OR INABILITY TO USE HAILY.
+   NOTHING IN THIS LICENSE LIMITS LIABILITY THAT CANNOT BE LIMITED BY LAW.
+
+8. Updates and changes
+
+   DXSL may update Haily, change or remove features, or stop distributing it, and may
+   change this license. The license text in effect for a version is the one published with
+   it; continuing to use Haily after a change means accepting the new terms.
+
+9. Termination
+
+   This license ends automatically if you breach it. On termination you must stop using
+   Haily and uninstall it. You may end it at any time by uninstalling Haily.
+
+10. Terms of use and privacy
+
+   The terms of use at https://haily.dxsl.org/en/terms/ and the privacy policy at
+   https://haily.dxsl.org/en/privacy/ also apply. Where they conflict with this license on
+   the rights granted in Haily itself, this license prevails.
+
+Contact: haily@dxsl.org
+
+---
+
+Tóm tắt (bản tiếng Việt chỉ để tham khảo; văn bản tiếng Anh ở trên là bản có giá trị):
+
+Haily là phần mềm mã nguồn đóng, © DXSL. Bạn được cài và dùng Haily miễn phí cho mục đích cá
+nhân (kể cả công việc hằng ngày của chính bạn) trên máy bạn sở hữu hoặc quản lý. Không được bán,
+cho thuê, phân phối lại, cung cấp như dịch vụ, sao chép ngoài mục đích cài đặt và sao lưu, dịch
+ngược hay sửa đổi Haily, hoặc gỡ bỏ thông báo bản quyền. Dùng cho nhóm, công ty, tổ chức cần
+DXSL đồng ý trước bằng văn bản (haily@dxsl.org). Dịch vụ bên thứ ba (nhà cung cấp mô hình AI,
+Telegram, GitHub…) theo điều khoản riêng của họ. Các thành phần mã nguồn mở đi kèm giữ nguyên
+giấy phép của chúng. Phần mềm được cung cấp nguyên trạng, không bảo hành; DXSL không chịu trách
+nhiệm về thiệt hại gián tiếp hay mất dữ liệu trong phạm vi pháp luật cho phép. Giấy phép tự chấm
+dứt khi bạn vi phạm.
